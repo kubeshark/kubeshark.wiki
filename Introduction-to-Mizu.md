@@ -1,6 +1,6 @@
 Mizu is a Kubernetes-aware network sniffer that consists of two separate programs: one program is CLI, and the other program is Agent.
 
-![Architecture](https://i.ibb.co/4MQYw4p/Untitled-2021-11-09-1330.png)
+![Architecture](https://i.ibb.co/HhFj6Kz/Untitled-2021-11-09-1330-white.png)
 
 ## CLI
 
