@@ -1,7 +1,7 @@
 In this tutorial we'll explain two development workflows for [Mizu](https://github.com/up9inc/mizu):
 
 - Standard development workflow that you build a Docker image, publish into Docker Hub and pull it to Kubernetes. The workflow is only necessary if you're developing some Kubernetes specific feature.
-- Local machine development workflow that you run Mizu Agent on your machine with `sudo` privileges. Which is much faster than the standard development workflow and can be used if you're **not** developing a Kubernetes specific feature.
+- Local machine development workflow that you run Mizu Agent on your machine with `cap_net_raw` and `cap_net_admin` capabilities. Which is much faster than the standard development workflow and can be used if you're **not** developing a Kubernetes specific feature.
 
 ## Standard Development Workflow
 
