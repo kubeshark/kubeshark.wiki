@@ -9,7 +9,7 @@ points to. Mizu CLI also configures the Mizu Agent according to the parameters s
 
 It can be built using the `make cli` command, which is a `Makefile` rule.
 
-Mizu CLI is the program that's published under the [latest release](https://github.com/up9inc/mizu/releases/latest) section. The supported operating systems are macOS(darwin) and Linux (64-bit only).
+Mizu CLI is the program that's published under the [latest release](https://github.com/up9inc/mizu/releases/latest) section. The supported operating systems are Windows, macOS(darwin) and Linux (64-bit only).
 
 Mizu CLI automatically establishes a proxy to the Mizu Agent as soon as it's deployed, so the user can effortlessly access the web UI.
 
