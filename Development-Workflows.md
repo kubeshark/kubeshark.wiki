@@ -176,8 +176,7 @@ Save this script to a file named `dev.sh`:
 ```bash
 #!/bin/bash
 
-rm entries.db
-rm -rf pprof/* && make clean && make agent
+rm -rf entries/ && mkdir -p entries && rm -rf pprof/* && make clean && make agent
 sudo setcap cap_net_raw,cap_net_admin=eip ./agent/build/mizuagent
 ./agent/build/mizuagent --api-server & \
 PID1=$! && \
