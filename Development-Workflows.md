@@ -174,8 +174,6 @@ This method involves doing everything on your local machine without requiring an
 Save this script to a file named `dev.sh`:
 
 ```bash
-#!/bin/bash
-
 rm -rf entries/ && mkdir -p entries && rm -rf pprof/* && make clean && make agent
 sudo setcap cap_net_raw,cap_net_admin=eip ./agent/build/mizuagent
 ./agent/build/mizuagent --api-server & \
@@ -185,8 +183,7 @@ GOGC=12800 NODE_NAME=dev TAPPED_ADDRESSES_PER_HOST='{"dev": ["localhost"]}' \
     ./agent/build/mizuagent \
         -i any \
         --tap \
-        --api-server-address ws://localhost:8899/wsTapper \
-        --nodefrag & \
+        --api-server-address ws://localhost:8899/wsTapper & \
 PID2=$! && \
 read -r -d '' _ </dev/tty
 kill -9 $PID1 && \
