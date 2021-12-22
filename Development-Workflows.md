@@ -196,7 +196,7 @@ sudo setcap cap_net_raw,cap_net_admin=eip ./agent/build/mizuagent
 ./agent/build/mizuagent --api-server & \
 PID1=$! && \
 sleep 0.5 && \
-GOGC=12800 NODE_NAME=dev TAPPED_ADDRESSES_PER_HOST='{"dev": ["localhost"]}' \
+GOGC=12800 NODE_NAME=dev \
     ./agent/build/mizuagent \
         -i any \
         --tap \
