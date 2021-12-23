@@ -1,7 +1,5 @@
 Mizu is a Kubernetes-aware network sniffer that consists of two separate programs: one program is CLI, and the other program is Agent.
 
-![Architecture](https://i.ibb.co/HhFj6Kz/Untitled-2021-11-09-1330-white.png)
-
 ## CLI
 
 Mizu CLI is responsible for the deployment of Mizu Agent to the Kubernetes cluster which your `kubectl`
