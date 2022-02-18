@@ -2,6 +2,11 @@ This document summarizes main and fixes changes published in stable (aka `main`)
 
 **NOTE**: please note the version numbering change - after 0.25.0 the next stable release is 26.0. From now on Mizu use will `Version.Patch` form for stable releases, and development builds are numbered `Version.Patch-devBUILDNUM`
 
+
+## 27.2
+### fixes
+- fixed typo in `helm` command quoted in `mizu install`
+
 ## 27.1
 ### improvements
 - service map is enabled by default
