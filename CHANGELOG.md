@@ -2,6 +2,10 @@ This document summarizes main and fixes changes published in stable (aka `main`)
 
 **NOTE**: please note the version numbering change - after 0.25.0 the next stable release is 26.0. From now on Mizu use will `Version.Patch` form for stable releases, and development builds are numbered `Version.Patch-devBUILDNUM`
 
+## 28.0
+### improvements
+- added support for sniffing encrypted traffic (TLS) in the cluster
+- new command "check": which should validate user has sufficient requirements to run mizu 
 
 ## 27.2
 ### fixes
