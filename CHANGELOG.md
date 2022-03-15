@@ -13,7 +13,7 @@ This document summarizes main and fixes changes published in stable (aka `main`)
 
 ## 28.0
 ### improvements
-- added support for sniffing encrypted traffic (TLS) in the cluster
+- added support for sniffing encrypted traffic (TLS) in the cluster (currently support OpenSSL only)
 - new command "check": which should validate user has sufficient requirements to run mizu 
 
 ## 27.2
