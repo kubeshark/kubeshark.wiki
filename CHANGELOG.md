@@ -2,6 +2,15 @@ This document summarizes main and fixes changes published in stable (aka `main`)
 
 **NOTE**: please note the version numbering change - after 0.25.0 the next stable release is 26.0. From now on Mizu use will `Version.Patch` form for stable releases, and development builds are numbered `Version.Patch-devBUILDNUM`
 
+## 29.0
+### improvements:
+- mizu check pre-tap - added cluster connectivity check to Docker-Hub
+- no-redact - will not store to db sensitive data
+- mizu tap - Add option to specify k8s context
+- mizu install - get the latest mizu ent template
+### fixes:
+- basenine files took all available persistent volume space
+
 ## 28.0
 ### improvements
 - added support for sniffing encrypted traffic (TLS) in the cluster
