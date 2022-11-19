@@ -5,7 +5,7 @@ This document summarizes main and fixes changes published in stable (aka `main`)
 https://github.com/kubeshark/kubeshark/wiki/CHANGELOG
 
 ## 37.0
-### changes:
+### changes
 - Mizu is now Kubeshark
 
 ## 28.0
