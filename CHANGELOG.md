@@ -4,6 +4,12 @@ This document summarizes main and fixes changes published in stable (aka `main`)
 
 https://github.com/kubeshark/kubeshark/wiki/CHANGELOG
 
+## 38.1
+
+### fixes
+
+- The annoyingly long `file:line` section in the logs of CLI is fixed.
+
 ## 38.0
 
 ### changes
