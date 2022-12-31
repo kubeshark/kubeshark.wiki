@@ -6,6 +6,8 @@ https://github.com/kubeshark/kubeshark/wiki/CHANGELOG
 
 ## 38.0
 
+### changes
+
 - The [kubeshark/kubeshark](https://hub.docker.com/r/kubeshark/kubeshark/tags) Docker image splitted into 3 different images to achieve
 faster pulls and ease of maintenance:
   - [kubeshark/front](https://hub.docker.com/r/kubeshark/front/tags)
