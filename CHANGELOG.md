@@ -10,11 +10,11 @@ https://github.com/kubeshark/kubeshark/wiki/CHANGELOG
 ## Release Highlights
 **Keywords**: Traffic Retention, Offline View, Release Namespace, IRSA, kube2iam, config merge
 
-In addition to numerous bug fixes, new support for offline retained traffic viewing using AWSS3. Support for kube2iam and IRSA mechanisms. Annotations and IngressClass and more.
+In addition to numerous bug fixes, new support for offline retained traffic viewing using AWS S3. Support for kube2iam and IRSA mechanisms. Annotations and IngressClass and more.
 
 ## Breaking Changes
 - Default deployment namespace is now `default` and not `kubeshark` 
-- Configuration attribute `selfnamespace` was changed to `releasenamespace` to comply with Helm best practices
+- Configuration attribute `selfnamespace` was changed to `tap.release.namespace` to comply with Helm best practices
 
 ### Additional Enhancements and Changes
 
