@@ -5,7 +5,7 @@ This document summarizes main and fixes changes published in stable (aka `main`)
 https://github.com/kubeshark/kubeshark/wiki/CHANGELOG
 
 
-# 4X.X (2023-07-04) 
+# 41.2 (2023-07-04) 
 
 ## Release Highlights
 **Keywords**: Traffic Retention, Offline View, Release Namespace, IRSA, kube2iam, config merge
