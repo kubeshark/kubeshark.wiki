@@ -1,1 +1,1 @@
-Kubeshark documentation has a new home: https://docs.kubeshark.co/
+Kubeshark's documentation has a new home: https://docs.kubeshark.co/
